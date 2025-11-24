@@ -1,0 +1,216 @@
+/* =========================================
+   1. VARIABLES IDÉNTICAS A TU SITIO WEB
+   ========================================= */
+:root {
+    /* Tu paleta exacta */
+    --color-fondo: #FFFFFF;
+    --color-fondo-secundario: #F8F9FA;
+    --color-texto-principal: #212529;
+    --color-texto-secundario: #6C757D;
+    --color-acento-principal: #0066CC;  /* El azul de tu marca */
+    --color-acento-secundario: #FFB800; /* El amarillo/dorado */
+    --color-borde: #DEE2E6;
+    
+    /* Tus sombras */
+    --sombra-suave: 0 2px 8px rgba(0, 0, 0, 0.08);
+    --sombra-media: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Configuración base para simular papel */
+body {
+    background-color: #525659;
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    color: var(--color-texto-principal);
+}
+
+.hoja-a4 {
+    background: white;
+    width: 210mm;
+    min-height: 297mm;
+    padding: 20mm;
+    box-sizing: border-box; /* Importante para que el padding no agrande la hoja */
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    position: relative;
+}
+
+/* =========================================
+   2. ESTILOS DEL LINK (Lo que pediste)
+   ========================================= */
+.seccion-destacada {
+    margin-bottom: 30px;
+    background: linear-gradient(to right, rgba(0, 102, 204, 0.05), transparent);
+    border-left: 4px solid var(--color-acento-principal);
+    padding: 10px 20px;
+    border-radius: 0 8px 8px 0;
+}
+
+.web-link {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.2rem;
+    color: var(--color-acento-principal);
+    text-decoration: none;
+    font-weight: 700;
+    margin: 10px 0;
+    word-break: break-all;
+}
+
+.web-link:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   3. ESTILOS VISUALES DEL SITIO
+   ========================================= */
+h1, h2, h3, h4 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--color-texto-principal);
+}
+
+/* Header del documento */
+.doc-header {
+    border-bottom: 2px solid var(--color-acento-principal);
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.brand-title {
+    font-size: 2rem;
+    color: var(--color-acento-principal);
+    margin: 0;
+}
+
+.doc-meta {
+    text-align: right;
+}
+
+.doc-meta h2 {
+    font-size: 1rem;
+    color: var(--color-texto-secundario);
+    margin: 0;
+    font-weight: 500;
+}
+
+/* Títulos de sección con tu estilo */
+.titulo-seccion {
+    font-size: 1.4rem;
+    color: var(--color-texto-principal);
+    border-bottom: 1px solid var(--color-borde);
+    padding-bottom: 8px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+/* Tarjetas (Cards) estilo Urban Plaza */
+.card-info, .card-simple {
+    background: var(--color-fondo);
+    border: 1px solid var(--color-borde);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: var(--sombra-suave);
+    margin-bottom: 15px;
+}
+
+/* Grid system */
+.grid-2-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Listas limpias */
+.lista-clean {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+.lista-clean li {
+    padding: 5px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.sitemap-list li {
+    margin-bottom: 8px;
+}
+
+.check-list {
+    list-style: none;
+    padding: 0;
+}
+
+.check-list li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 8px;
+}
+
+/* Paleta de colores visual */
+.paleta-container {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.color-swatch {
+    width: 80px;
+    height: 80px;
+    border-radius: 12px; /* Tu border-radius de cards */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 10px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    box-shadow: var(--sombra-suave);
+    border: 1px solid rgba(0,0,0,0.1);
+}
+
+/* Footer */
+.doc-footer {
+    position: absolute;
+    bottom: 20mm;
+    width: calc(100% - 40mm); /* Restar paddings */
+    text-align: center;
+    border-top: 1px solid var(--color-borde);
+    padding-top: 10px;
+    font-size: 0.8rem;
+    color: var(--color-texto-secundario);
+}
+
+/* Botón de imprimir */
+.btn-print {
+    background: var(--color-acento-principal);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    font-family: 'Poppins', sans-serif;
+}
+
+.btn-print:hover {
+    background: #0052A3; /* Tu color hover */
+}
+
+/* =========================================
+   ESTILOS SOLO PARA IMPRESIÓN
+   ========================================= */
+@media print {
+    body { background: none; }
+    .hoja-a4 { width: 100%; box-shadow: none; margin: 0; padding: 0; height: auto; }
+    .no-print { display: none !important; }
+    .page-break { page-break-after: always; }
+    
+    /* Asegurar colores de fondo */
+    * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+}
